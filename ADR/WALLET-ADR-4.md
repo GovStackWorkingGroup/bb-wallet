@@ -1,7 +1,7 @@
 ---
 title: Must a Wallet Solution be capable of holding multiple credentials
-status: proposed
-date: 2026-11-03
+status: Agreed
+date: 2026-11-25
 decision-makers:
   - Architecture Working Group
 consulted:
@@ -35,13 +35,11 @@ Currently the Wallet BB Specification (v1.2) definition does not explictly defin
 
 ## Decision Outcome
 
-*To be confirmed by the Architecture Working Group.*
-
-The work that produced this ADR recommends **Option 1, Must Support Multiple Credentials**. 
+The working group discussed at length on 25th November the pro's and con's of each solution and agreed (all for with exception of 1 abstention) with  **Option 1, Must Support Multiple Credentials** as this re-affirms the principles of GovStack around the higher bar of re-use and WoG(Whole of Government) Approach.
 
 ### Consequences
 
-*To be completed once the option is confirmed.* 
+Wallet spec release will include as a requirement for compliance that it must be able to support multiple credentials. A clarifying informational statement may be added that this does not bind the implementation to having multiple credentials just the solution must be capable of.
 
 ### Confirmation
 
