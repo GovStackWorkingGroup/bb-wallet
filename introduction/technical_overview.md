@@ -12,16 +12,16 @@ Products called wallets differ in what they hold and in whom they deal with:
 * **Crypto hardware wallets** hold keys the holder generates, and no credential issued by anyone. They are not wallets in the sense of this specification (WALLET-TDR-2026-10-3), though they may serve as a wallet's secure component.
 * **Credential carriers**, such as a QR code printed on paper, carry one credential and are not bound to the holder. They are credential presentations, not wallets (WALLET-TDR-2026-10-3). A conformant wallet makes the same presentation through the `code` option.
 
-What every wallet does is the same: keep credentials signed by someone else secure, check them before keeping them, and present them only with the holder's consent. What differs is which credential types it handles and how it presents them, and whether it takes part in a credentials ecosystem. The conformance profiles follow that line.
+What every wallet does is the same: keep credentials signed by someone else secure, check them before keeping them, and present them only with the holder's consent. What differs is which credential types it handles and how it presents them, and whether it takes part in a credentials ecosystem. The core and extensions follow that line.
 
-## Conformance profiles
+## Core and extensions
 
-| Profile | Type | Functionalities | Requires | Suited to |
+| Module | Conformance | Functionalities | Requires | Suited to |
 |---|---|---|---|---|
-| [Credential Wallet](../conformance-profiles/credential-wallet/introduction.md) | Core | Secure Storage, Wallet Integrity, Holder Authentication, Credential Acquisition, Updating Credentials, Identifying Expired Credentials, Identifying Revoked Credentials, Removing a Credential, Portability, Presenting a Credential, Transaction Logs; Wallet as Authenticator and Signing with the Wallet (roadmap) | | Every wallet, including one for tickets and passes only |
-| [Verifiable Credentials](../conformance-profiles/verifiable-credentials/introduction.md) | Extension | Verifiable Credential Acquisition, Holder Binding, Verifiable Credential Lifecycle, Answering a Verifier's Request, Privacy-preserving Presentation, Complaint Submission, Data Deletion Request | | Wallets in a credentials ecosystem |
-| [Remote Presentation](../conformance-profiles/remote-presentation/introduction.md) | Extension | Remote Presentation | Verifiable Credentials | Online services that verify credentials |
-| [Proximity Presentation](../conformance-profiles/proximity-presentation/introduction.md) | Extension | Proximity Presentation | Verifiable Credentials | In-person checks, gates |
+| [Credential Wallet](../modules/core/introduction.md) | Core | Secure Storage, Wallet Integrity, Holder Authentication, Credential Acquisition, Updating Credentials, Identifying Expired Credentials, Identifying Revoked Credentials, Removing a Credential, Portability, Presenting a Credential, Transaction Logs; Wallet as Authenticator and Signing with the Wallet (roadmap) | | Every wallet, including one for tickets and passes only |
+| [Verifiable Credentials](../modules/extensions/verifiable-credentials/introduction.md) (`DRAFT`) | Extension | Verifiable Credential Acquisition, Holder Binding, Verifiable Credential Lifecycle, Answering a Verifier's Request, Privacy-preserving Presentation, Complaint Submission, Data Deletion Request | | Wallets in a credentials ecosystem |
+| [Remote Presentation](../modules/extensions/remote-presentation/introduction.md) (`DRAFT`) | Extension | Remote Presentation | Verifiable Credentials | Online services that verify credentials |
+| [Proximity Presentation](../modules/extensions/proximity-presentation/introduction.md) (`DRAFT`) | Extension | Proximity Presentation | Verifiable Credentials | In-person checks, gates |
 
 The core offers two choices, each met through at least one option:
 
@@ -45,7 +45,7 @@ A wallet declares the options it meets and the extensions it claims. GovMarket s
 | Wallet that adds passes but presents only over OpenID4VP | Not conformant: its passes cannot be presented |
 | Crypto hardware wallet | Not conformant: it holds no credential signed by an issuer |
 
-## How the profiles divide the capabilities
+## How the core and extensions divide the capabilities
 
 | Capability | Credential Wallet | Verifiable Credentials | Remote Presentation | Proximity Presentation |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ A wallet declares the options it meets and the extensions it claims. GovMarket s
 | Online Authentication | Wallet as Authenticator (roadmap) | | | |
 | Document Signing | Signing with the Wallet (roadmap) | | | |
 
-Privacy-Preserving Disclosure and Holder Recourse are provided only by wallets that claim Verifiable Credentials and a request-based presentation profile. A code shown on screen is the same every time and identifies no verifier, so it can offer neither.
+Privacy-Preserving Disclosure and Holder Recourse are provided only by wallets that claim Verifiable Credentials and a request-based presentation extension. A code shown on screen is the same every time and identifies no verifier, so it can offer neither.

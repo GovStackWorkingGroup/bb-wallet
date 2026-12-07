@@ -6,8 +6,8 @@ toc:
     - technical_overview.md
     - references.md
     - terminology.yml
-  conformance-profiles:
-    - credential-wallet:
+  modules:
+    - core:
         - introduction.md
         - functionalities/secure-storage.md
         - functionalities/wallet-integrity.md
@@ -22,7 +22,7 @@ toc:
         - functionalities/transaction-logs.md
         - functionalities/wallet-as-authenticator.md
         - functionalities/signing-with-the-wallet.md
-    - verifiable-credentials:
+    - extensions/verifiable-credentials:
         - introduction.md
         - functionalities/vc-acquisition.md
         - functionalities/holder-binding.md
@@ -31,10 +31,10 @@ toc:
         - functionalities/privacy-preserving-presentation.md
         - functionalities/complaint-submission.md
         - functionalities/data-deletion-request.md
-    - remote-presentation:
+    - extensions/remote-presentation:
         - introduction.md
         - functionalities/remote-presentation.md
-    - proximity-presentation:
+    - extensions/proximity-presentation:
         - introduction.md
         - functionalities/proximity-presentation.md
   resources:

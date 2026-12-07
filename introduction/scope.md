@@ -15,7 +15,7 @@ Version 2.0 of the Wallet Building Block specifies what a wallet does for its ho
 
 The specification is independent of any single credential format. It references the W3C Verifiable Credentials Data Model, IETF SD-JWT VC and ISO/IEC 18013-5 mdoc for verifiable credentials.
 
-Its requirements are grouped into conformance profiles: a core profile that every conformant wallet meets, and extensions for verifiable credentials and for remote and proximity presentation. The [Technical Overview](technical_overview.md) describes the profiles and what a conformance claim looks like.
+Its requirements are organised into a core that every conformant wallet meets, and extensions for verifiable credentials and for remote and proximity presentation. The extensions are drafts in this version: they cannot be claimed until they are published. The [Technical Overview](technical_overview.md) describes the core and extensions and what a conformance claim looks like.
 
 ## Out of Scope
 
